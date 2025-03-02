@@ -1,0 +1,8 @@
+Alasan memilih model Random Forest Regressor:
+- cocok utk data tabular multi-fitur seperti dataset ini, dengan random forest itu gabutuh normalisasi fitur, dan juga bisa nanganin variabel numerik dan kategorikal dengan baik
+- dapat menangkap hubungan non-linear antar fitur
+- bisa tahan outlieer dan gaa terlalu sensitif terhadap preprocessing
+- performanya itu baik bahkan tanpa tuning berat
+
+Perbandingan kalau dengan model lain (Linear Regression, KNN Regressor, SVR, Random Forest)
+- lebih akurat dan juga tahan outlier dan lebih fleksibel
